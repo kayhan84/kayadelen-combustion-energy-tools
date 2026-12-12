@@ -1,6 +1,8 @@
 {
   "status": "NUMERICAL_EVIDENCE_PASS",
-  "public_release_authorized": false,
+  "public_release_authorized": true,
+  "release_authorization_basis": "Author confirmed no legal impediment; individual publishing agreement not independently inspected.",
+  "application_version": "1.0.0",
   "matlab_version": "26.1.0.3234472 (R2026a) Update 1",
   "s1_sha256": "dc026fab618f68583e177fd8f210ce4578e516fe31b4c46d37184c873886b556",
   "xsteam_sha256": "9ca73c1b343c59c7ff483d489a096a6881a1726f869985f2ed107c5257a2b4ff",

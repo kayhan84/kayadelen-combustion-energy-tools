@@ -2,7 +2,9 @@ cff-version: 1.2.0
 message: "If this scientific model contributes to your research, please cite the original peer-reviewed article."
 title: "Kayadelen Combustion & Energy Research Tools"
 type: software
-version: "1.0.0-rc.3"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/kayhan84/kayadelen-combustion-energy-tools"
 authors:
   - family-names: Kayadelen
     given-names: Hasan Kayhan
