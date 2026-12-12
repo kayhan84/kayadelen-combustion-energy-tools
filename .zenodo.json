@@ -1,0 +1,31 @@
+{
+  "title": "Kayadelen Combustion & Energy Research Tools",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Kayadelen, Hasan Kayhan",
+      "affiliation": "Yildiz Technical University"
+    }
+  ],
+  "description": "<p>Browser-based scientific software for equilibrium adiabatic flame temperature prediction in steam-injected hydrocarbon-air combustion. Implements the published 1,676-coefficient algebraic surrogate and IAPWS-IF97 steam properties. Numerical equivalence was checked on 4,050 MATLAB and 1,900 XSteam/coupled AFT cases within the original domain; this is not experimental validation. Optional reactant temperatures from 298.15 K to below 300 K are flagged as unvalidated extrapolation.</p><p>Original peer-reviewed model: Fuel 431 (2027), 142420. DOI: 10.1016/j.fuel.2026.142420. Please cite the article when the model contributes to research.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.fuel.2026.142420",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article"
+    }
+  ],
+  "keywords": [
+    "combustion",
+    "adiabatic flame temperature",
+    "steam injection",
+    "chemical equilibrium",
+    "hydrocarbon fuels",
+    "thermochemistry",
+    "IAPWS-IF97"
+  ]
+}
