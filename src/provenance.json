@@ -1,0 +1,14 @@
+{
+  "doi": "10.1016/j.fuel.2026.142420",
+  "source": "Supplementary_Material_S1(3).docx, dated 2026-11-26; coefficient records extracted from all 26 pages",
+  "cross_check": "All 280 dry and 357 available steam rows match earlier MATLAB text extract; 52 G\u00fclder coefficients extracted from MATLAB listing. Original file byte hash unavailable.",
+  "coefficient_counts": [
+    52,
+    280,
+    1344
+  ],
+  "coefficients_json_sha256": "8fd655d6b74b323a3ff1392730796ce9c6948705029868790c743abf2b11c8ec",
+  "archived_s1_sha256": "dc026fab618f68583e177fd8f210ce4578e516fe31b4c46d37184c873886b556",
+  "archived_hash_source": "REPRODUCIBILITY_AUDIT_REPORT_TR.txt, 2026-11-02; raw source not rehashed here",
+  "reference_grid_source": "gulder_MODELB_gpt7_steam_parfor_CEA9_15core_AR_PROGRESS_STRICT_v7_PHI_EXT_V6.m; reconstructed row count 1021650 matches paper"
+}

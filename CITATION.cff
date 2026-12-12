@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If this scientific model contributes to your research, please cite the original peer-reviewed article."
+title: "Kayadelen Combustion & Energy Research Tools"
+type: software
+version: "1.0.0-rc.3"
+authors:
+  - family-names: Kayadelen
+    given-names: Hasan Kayhan
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Kayadelen
+      given-names: Hasan Kayhan
+  title: "A steam-enthalpy-aware algebraic model for equilibrium adiabatic flame temperature in steam-injected hydrocarbon–air combustion"
+  journal: Fuel
+  volume: 431
+  year: 2027
+  article-number: "142420"
+  doi: 10.1016/j.fuel.2026.142420

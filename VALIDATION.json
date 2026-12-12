@@ -1,0 +1,46 @@
+{
+  "status": "NUMERICAL_EVIDENCE_PASS",
+  "public_release_authorized": false,
+  "matlab_version": "26.1.0.3234472 (R2026a) Update 1",
+  "s1_sha256": "dc026fab618f68583e177fd8f210ce4578e516fe31b4c46d37184c873886b556",
+  "xsteam_sha256": "9ca73c1b343c59c7ff483d489a096a6881a1726f869985f2ed107c5257a2b4ff",
+  "reports": {
+    "matlab": {
+      "rows": 4050,
+      "max_abs_difference": {
+        "temperature_component_K": 9.549694368615746e-12
+      },
+      "sha256": "b7bc8d952f8a612566454c901111db2bbdabf32063b8cb054438f08fcf11849e"
+    },
+    "steam": {
+      "rows": 1900,
+      "max_abs_difference": {
+        "temperature_component_K": 1.2050804798491299e-11,
+        "enthalpy_kJ_kg": 1.3499038686859421e-06,
+        "saturation_K": 3.410605131648481e-13,
+        "coupled_AFT_K": 1.4212446330930106e-07
+      },
+      "sha256": "e2d54f35aa7b04f035925c59fa174d452761c7ac85acff88ce9bf7804d7f5d99"
+    }
+  },
+  "release_candidate": "1.0.0-rc.3",
+  "validated_engine_version": "0.3.0-preview",
+  "scope": "Numerical parity on 4,050 model and 1,900 steam-state fixtures, not experimental validation or cryptographic attestation of execution.",
+  "engine_sha256": {
+    "coefficients.json": "8fd655d6b74b323a3ff1392730796ce9c6948705029868790c743abf2b11c8ec",
+    "engine.js": "4e816926efb1468d9c74c77fd533d6eb17e65708ee9dc94032d1f7c6a8d682b2",
+    "steam.js": "6843b4ac2a5d18f3665eeec552a6e98e23e7d21f2159b2bb42b62297f6f53ba1"
+  },
+  "extension": {
+    "range_K": "298.15 <= Tu < 300",
+    "status": "UNVALIDATED_EXTRAPOLATION",
+    "opt_in_required": true,
+    "previous_engine_hashes_retained_as_historical_evidence": true
+  },
+  "rc3_change": "Fixed dry-air composition disclosure and CSV metadata; numerical engine, coefficients and steam module unchanged from rc.2.",
+  "rc3_unchanged_engine_sha256": {
+    "engine.js": "3d1d61b42369f12f167d6bdafd6507418402f154044656df3f7b6031153577f4",
+    "steam.js": "6843b4ac2a5d18f3665eeec552a6e98e23e7d21f2159b2bb42b62297f6f53ba1",
+    "coefficients.json": "8fd655d6b74b323a3ff1392730796ce9c6948705029868790c743abf2b11c8ec"
+  }
+}
